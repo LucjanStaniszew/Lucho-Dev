@@ -46,6 +46,9 @@ Accent: #B6F36B
 body{
     background-color: var(--bg-ppal);
 }
+main{
+    padding: 10px 50px;
+}
 /* TITULOS */
 h1, h2, h3, h4, h5, h6{
     font-family: var(--font-ppal);
@@ -83,7 +86,6 @@ ul{
     list-style: none;
 }
 
-
 /*  */
 /* HEADER */
 /*  */
@@ -92,70 +94,162 @@ ul{
     color: var(--accent);
 }
 .nav-link:hover{
+    border: var(--accent) 2px solid;
+    border-radius: 15px;
+    padding: 5px;
     color: var(--titles);
 }
-
 
 /*  */
 /* FOOTER */
 /*  */
 
-footer .rrss{
-    width: 100px;
+footer{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+footer ul{
+    display: flex;
+    gap: 15px;
+}
+.rrss{
+    width: 3vw;
     height: auto;
+}
+.whatsapp{
+    position: fixed;
+    bottom: 50px;
+    right: 50px;
 }
 
 /*  */
 /* HOME */
 /*  */
 
+.home{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.home-titles{
+    text-align: center;
+}
 .name{
     color: var(--accent);
 }
-
+.home-list{
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+.home-list li{
+    padding: 10px;
+    border: var(--accent) 2px solid;
+    border-radius: 15px;
+}
 .img-home{
     width: 50vw;
     height: auto;
 }
-.img-home:active{
-    scale: 1.5;
+
+/*  */
+/* PROYECTOS */
+/*  */
+
+.proyectos{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.pr{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    gap: 50px;
+}
+.pr-card{
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    text-align: center;
+    width: 30%;
+}
+.pr-title{
+    color: var(--text);
+}
+.pr-img{
+    width: 50%;
+}
+.pr-link{
+    padding: 10px;
+    color: var(--accent);
+    border: var(--titles) 2px solid;
+    border-radius: 15px;
 }
 
-.req:required{
-    font-size: 1.5rem;
-    color: crimson;
+/*  */
+/* TECS */
+/*  */
+
+/*  */
+/* NOSOTROS */
+/*  */
+
+.about{
+    padding: 0 200px;
+}
+.about h1, .about h2{
+    text-align: center;
+}
+.about-title{
+    color: var(--accent);
+}
+.us{
+    float: left;
+    width: 40%;
+    margin-right: 75px;
 }
 
-.dis:disabled{
-    background-color: var(--accent);
+/*  */
+/* CONTACTO */
+/*  */
+
+.cont{
+    height: 80vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 100px;
+}
+.cont-sec{
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    gap: 25px;
+}
+iframe{
+    width: 30%;
+}
+.yt1{order: 1;}
+.yt2{order: 3;}
+form{
+    text-align: center;
+    width: 30%;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    order: 2;
+    color: var(--accent);
+}
+.submit{
+    background-color: transparent;
     color: var(--titles);
-}
-.boca{
-    font-size: 1.5rem;
-    height: 10vh;
-}
-.boca:focus{
-    background-color: darkblue;
-    color: gold;
-}
-
-.nth{
-    font-size: 1.5rem;
-}
-.nth p:nth-child(1){
-    font-size: 3rem;
-}
-
-.nth p:nth-child(2){
-    color: var(--accent);
-}
-
-.nth p:nth-child(3){
-    color: crimson;
-    font-size: 2rem;
-}
-
-.nth p::selection{
-    color: var(--accent);
-    background-color: var(--titles);
+    border-radius: 15px;
+    border: var(--accent) 2px solid;
 }

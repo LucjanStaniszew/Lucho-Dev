@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LuchoProyecto</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <link rel="stylesheet" href="../style/style.css">
+    <link rel="shortcut icon" href="../assets/fav.png" type="image/x-icon">
+</head>
+<body>
+    <header class="sticky-top">
+        <nav class="navbar bg-body-dark" data-bs-theme="dark">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="../index.html">Home</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse text-center position-absolute top-100 end-0 p-3" id="navbarNav">
+                    <ul class="navbar-nav">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="./proyectos.html">Proyectos</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="./tecs.html">Tecnologías</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="./nosotros.html">Nosotros</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="./contacto.html">Contacto</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="proyectos">
+        <h1>Proyectos en los que trabajamos</h1>
+        <section class="pr">
+            <article class="pr-card">
+                <h2 class="pr-title">Burger-X</h2>
+                <img src="../assets/pro/burger-x.png" alt="Proyecto" class="pr-img">
+                <p class="pr-desc">Sitio web de una hamburguesería ficticia, diseñado para presentar su menú, promociones y propuesta gastronómica mediante una identidad visual moderna y atractiva.</p>
+                <a href="https://lucjanstaniszew.github.io/BurgerX/" class="pr-link">Repo en Vivo</a>
+            </article>
+            <article class="pr-card">
+                <h2 class="pr-title">Kingsman</h2>
+                <img src="../assets/pro/kingsman.png" alt="Proyecto" class="pr-img">
+                <p class="pr-desc">Sitio web inspirado en la sastrería clásica, con una estética elegante y sofisticada para presentar servicios, productos y el estilo de la marca.</p>
+                <a href="https://lucjanstaniszew.github.io/Kingsman-Tailoring/" class="pr-link">Repo en Vivo</a>
+            </article>
+            <article class="pr-card">
+                <h2 class="pr-title">Metallica Fan Page</h2>
+                <img src="../assets/pro/metlogo.png" alt="Proyecto" class="pr-img">
+                <p class="pr-desc">Página dedicada a la banda Metallica, con información sobre su historia, discografía y trayectoria, combinando diseño visual y contenido musical.</p>
+                <a href="https://metallica-fan-page.vercel.app/" class="pr-link">Repo en Vivo</a>
+            </article>
+            <article class="pr-card">
+                <h2 class="pr-title">Punto Cafe</h2>
+                <img src="../assets/pro/punto-cafe.png" alt="Proyecto" class="pr-img">
+                <p class="pr-desc">Sitio web de una cafetería de especialidad ficticia, con una identidad visual cálida y elegante para presentar variedades de café y su propuesta gastronómica.</p>
+                <a href="https://lucjanstaniszew.github.io/Punto-Cafe/" class="pr-link">Repo en Vivo</a>
+            </article>
+            <article class="pr-card">
+                <h2 class="pr-title">Toy Story Fan Page</h2>
+                <img src="../assets/pro/toy-story.png" alt="Proyecto" class="pr-img">
+                <p class="pr-desc">Página dedicada al universo de Toy Story, con información sobre sus personajes, películas y momentos destacados de la saga.</p>
+                <a href="https://lucjanstaniszew.github.io/Toy-Story-Fan-Page/" class="pr-link">Repo en Vivo</a>
+            </article>
+        </section>
+    </main>
+
+    <footer>
+        <p>Desarrollado por Jesús y Luciano</p>
+        <p><span id="year"></span>&copy; Todos los Derechos Reservados</p>
+        <ul>
+            <li>
+                <a href="https://www.facebook.com/" target="_blank">
+                    <img src="../assets/logos/facebook.png" alt="Facebook" class="rrss">
+                </a>
+            </li>
+            <li>
+                <a href="https://www.instagram.com/" target="_blank">
+                    <img src="../assets/logos/instagram.png" alt="Instagram" class="rrss">
+                </a>
+            </li>
+            <li>
+                <a href="https://x.com/" target="_blank">
+                    <img src="../assets/logos/x.png" alt="X (Twitter)" class="rrss">
+                </a>
+            </li>
+            <li>
+                <a href="http://wa.me/549123456789" target="_blank">
+                    <img src="../assets/logos/whatsapp.png" alt="WhatsApp" class="rrss whatsapp">
+                </a>
+            </li>
+        </ul>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+    <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

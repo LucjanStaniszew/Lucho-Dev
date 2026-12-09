@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LuchoProyecto</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <link rel="stylesheet" href="../style/style.css">
+    <link rel="shortcut icon" href="../assets/fav.png" type="image/x-icon">
+</head>
+
+<body>
+    <header class="sticky-top">
+        <nav class="navbar bg-body-dark" data-bs-theme="dark">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="../index.html">Home</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse text-center position-absolute top-100 end-0 p-3" id="navbarNav">
+                    <ul class="navbar-nav">
+                        <li class="nav-item">
+                            <a class="nav-link" href="./proyectos.html">Proyectos</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="./tecs.html">Tecnologías</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="./nosotros.html">Nosotros</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="./contacto.html">Contacto</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <h1 class="text-center">Tecnologías que aprendemos</h1>
+        <div class="container">
+            <div class="row justify-content-center align-items-center gap-5">
+                <div class="col-12 col-md-10 col-xl-5">
+                    <div id="carouselTecsV" class="carousel slide">
+                        <div class="carousel-indicators">
+                            <button type="button" data-bs-target="#carouselTecsV" data-bs-slide-to="0"
+                                class="active" aria-current="true" aria-label="Slide 1"></button>
+                            <button type="button" data-bs-target="#carouselTecsV" data-bs-slide-to="1"
+                                aria-label="Slide 2"></button>
+                            <button type="button" data-bs-target="#carouselTecsV" data-bs-slide-to="2"
+                                aria-label="Slide 3"></button>
+                        </div>
+                        <div class="carousel-inner">
+                            <div class="carousel-item active">
+                                <img src="../assets/tecs/html.png" class="d-block w-100" alt="...">
+                                <div class="carousel-caption position-static">
+                                    <h5>HTML5</h5>
+                                    <p>Estructura y organiza el contenido de las páginas web mediante etiquetas semánticas.</p>
+                                </div>
+                            </div>
+                            <div class="carousel-item">
+                                <img src="../assets/tecs/css3.png" class="d-block w-100" alt="...">
+                                <div class="carousel-caption position-static">
+                                    <h5>CSS3</h5>
+                                    <p>Permite diseñar y dar estilo a sitios web mediante colores, animaciones, efectos y diseños visuales.</p>
+                                </div>
+                            </div>
+                            <div class="carousel-item">
+                                <img src="../assets/tecs/boot.png" class="d-block w-100" alt="...">
+                                <div class="carousel-caption position-static">
+                                    <h5>Bootstrap</h5>
+                                    <p>Framework CSS que facilita la creación de sitios web responsivos mediante componentes y estilos prediseñados.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <button class="carousel-control-prev" type="button" data-bs-target="#carouselTecsV"
+                            data-bs-slide="prev">
+                            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Previous</span>
+                        </button>
+                        <button class="carousel-control-next" type="button" data-bs-target="#carouselTecsV"
+                            data-bs-slide="next">
+                            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Next</span>
+                        </button>
+                    </div>
+                </div>
+                <div class="col-12 col-md-10 col-xl-6">
+                    <div id="carouselTecsH" class="carousel slide">
+                        <div class="carousel-indicators">
+                            <button type="button" data-bs-target="#carouselTecsH" data-bs-slide-to="0"
+                                class="active" aria-current="true" aria-label="Slide 1"></button>
+                            <button type="button" data-bs-target="#carouselTecsH" data-bs-slide-to="1"
+                                aria-label="Slide 2"></button>
+                            <button type="button" data-bs-target="#carouselTecsH" data-bs-slide-to="2"
+                                aria-label="Slide 3"></button>
+                        </div>
+                        <div class="carousel-inner">
+                            <div class="carousel-item active">
+                                <img src="../assets/tecs/flex-grid.png" class="d-block w-100" alt="...">
+                                <div class="carousel-caption position-static">
+                                    <h5>Flexbox y Grid</h5>
+                                    <p>Sistemas de diseño CSS que permiten organizar, distribuir y alinear elementos web mediante estructuras flexibles y cuadrículas.</p>
+                                </div>
+                            </div>
+                            <div class="carousel-item">
+                                <img src="../assets/tecs/git-hub.png" class="d-block w-100" alt="...">
+                                <div class="carousel-caption position-static">
+                                    <h5>Git y GitHub</h5>
+                                    <p>Herramientas para controlar versiones, gestionar cambios, alojar repositorios y colaborar en proyectos de programación.</p>
+                                </div>
+                            </div>
+                            <div class="carousel-item">
+                                <img src="../assets/tecs/sass.png" class="d-block w-100" alt="...">
+                                <div class="carousel-caption position-static">
+                                    <h5>SASS</h5>
+                                    <p>Preprocesador de CSS que permite escribir estilos más organizados y reutilizables mediante variables, funciones y anidamiento.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <button class="carousel-control-prev" type="button" data-bs-target="#carouselTecsH"
+                            data-bs-slide="prev">
+                            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Previous</span>
+                        </button>
+                        <button class="carousel-control-next" type="button" data-bs-target="#carouselTecsH"
+                            data-bs-slide="next">
+                            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Next</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>Desarrollado por Jesús y Luciano</p>
+        <p><span id="year"></span>&copy; Todos los Derechos Reservados</p>
+        <ul>
+            <li>
+                <a href="https://www.facebook.com/" target="_blank">
+                    <img src="../assets/logos/facebook.png" alt="Facebook" class="rrss">
+                </a>
+            </li>
+            <li>
+                <a href="https://www.instagram.com/" target="_blank">
+                    <img src="../assets/logos/instagram.png" alt="Instagram" class="rrss">
+                </a>
+            </li>
+            <li>
+                <a href="https://x.com/" target="_blank">
+                    <img src="../assets/logos/x.png" alt="X (Twitter)" class="rrss">
+                </a>
+            </li>
+            <li>
+                <a href="http://wa.me/549123456789" target="_blank">
+                    <img src="../assets/logos/whatsapp.png" alt="WhatsApp" class="rrss whatsapp">
+                </a>
+            </li>
+        </ul>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
