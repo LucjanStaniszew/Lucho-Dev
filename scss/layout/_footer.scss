@@ -1,0 +1,37 @@
+@use "../utilities/mixins" as m;
+
+footer{
+    @include m.flex-red(space-around,center);
+    ul{
+        display: flex;
+        gap: 15px;
+        .rrss{
+            width: 3vw;
+            height: auto;
+        }
+        .whatsapp{
+            position: fixed;
+            bottom: 50px;
+            right: 50px;
+        }
+    }
+    @include m.tablet{
+        flex-wrap: wrap;
+        ul{
+            gap: 40px;
+            .rrss{
+                width: 5vw;
+            }
+        }
+    }
+    @include m.mobile{
+        flex-direction: column;
+        text-align: center;
+        ul{
+            gap: 50px;
+            .rrss{
+                width: 10vw;
+            }
+        }
+    }
+}

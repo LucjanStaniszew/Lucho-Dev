@@ -1,0 +1,54 @@
+@use "../utilities/variables" as v;
+@use "../utilities/mixins" as m;
+@use "../utilities/extends";
+
+.home{
+    @extend %flex;
+    flex-direction: column;
+    .home-titles{
+        text-align: center;
+        .name{color: v.$accent;}
+        .home-list{
+            @include m.flex-red(center,start);
+            gap: 25px;
+            li{
+                padding: 10px;
+                border: v.$accent 2ps solid;
+                border-radius: 15px;
+                a{
+                    border: v.$accent 2px solid;
+                    border-radius: 15px;
+                    padding: 5px;
+                    font-weight: bold;
+                    transition: all 0.5s ease;
+                    &:hover{
+                        background-color: v.$accent;
+                        color: v.$bg-ppal;
+                    }
+                }
+            }
+        }
+        @include m.mobile{
+            @include m.flex(column,nowrap,center,center,15px);
+            .home-list{
+                flex-direction: column;
+            }
+        }
+    }
+    .img-home{
+        width: 50vw;
+        height: auto;
+        border-radius: 25px;
+        @include m.mobile{
+            width: 90vw;
+        }
+    }
+    @include m.tablet{
+        .home-titles{
+            @include m.flex(column,nowrap,center,center,15px);
+        }
+        .img-home{
+            width: 75vw;
+        }
+    }
+}

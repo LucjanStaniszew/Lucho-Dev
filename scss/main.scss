@@ -1,0 +1,11 @@
+// sass --watch scss/main.scss style/style.css
+
+@use "./utilities/reset";
+
+@use "./layout/header";
+@use "./layout/footer";
+
+@use "./pages/home";
+@use "./pages/proyectos";
+@use "./pages/nosotros";
+@use "./pages/contacto";

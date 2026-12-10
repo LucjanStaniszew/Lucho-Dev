@@ -1,0 +1,13 @@
+@use "../utilities/variables" as v;
+
+header{
+    .nav-link{
+        &:visited{color: v.$accent;}
+        &:hover{
+        border: v.$accent 2px solid;
+        border-radius: 15px;
+        padding: 5px;
+        color: v.$titles;
+        }
+    }
+}

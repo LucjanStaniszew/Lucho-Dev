@@ -1,0 +1,29 @@
+@use "../utilities/variables" as v;
+@use "../utilities/mixins" as m;
+
+.proyectos{
+    @include m.flex(column,nowrap,center,center,0);
+    .pr{
+        @include m.flex(row,wrap,space-around,start,50px);
+        .pr-card{
+            padding: 25px;
+            @include m.flex(column,nowrap,center,center,10px);
+            text-align: center;
+            width: 30%;
+            .pr-title{color: v.$text;}
+            .pr-img{width: 50%;}
+            .pr-link{
+                padding: 10px;
+                color: v.$accent;
+                border: v.$titles 2px solid;
+                border-radius: 15px;
+                font-weight: bolder;
+                transition: all ease 0.5s;
+                &:hover{
+                    background-color: v.$titles;
+                    color: v.$bg-ppal;
+                }
+            }
+        }
+    }
+}
